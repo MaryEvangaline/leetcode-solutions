@@ -1,4 +1,4 @@
-# Using Counter
+# Using Counter and most_common() built-in method
 from collections import Counter
 
 class Solution(object):
